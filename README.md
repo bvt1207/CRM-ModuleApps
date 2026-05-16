@@ -49,12 +49,13 @@ Hệ sinh thái **CRM mở rộng** này được thiết kế nhằm giải quy
 
 Hệ thống kết nối mượt mà dữ liệu từ điểm chạm đầu tiên (Touchpoint) đến bảng báo cáo của Ban Giám đốc (Executive Dashboard):
 
-````text
+```text
 [ WordPress Website ] ──(wp_lead_api)──> [ Odoo CRM Core ] ──(credit_limit_app)──> [ Sales Order ]
                                                  │
                                            (Data Source)
                                                  ▼
                                         [ Looker Studio ] ──> (BI Dashboard)
+```
 
 ## 📂 Cấu trúc dự án
 
@@ -64,4 +65,4 @@ CRM-ModuleApps/
 ├── credit_limit_app/     # Module logic cấu hình và kiểm tra hạn mức tín dụng
 ├── looker_studio/        # Tài liệu cấu hình, Data Mapping & Mẫu Dashboard BI
 └── README.md
-````
+```
